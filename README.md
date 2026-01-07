@@ -1,9 +1,11 @@
-# Telegram proposal tracker bot by your Bro
+# Telegram Proposal Tracker Bot by Citizen Web3
 
 ## What is this
 
 This bot is designed to keep up validator governance activity on a decent level. It tracks upcoming and active proposals in every specified network and gently (sometimes not very:) reminds about the necessity to vote. 
-We at Bro_n_Bro, have used this bot for a while now, and it helps to keep all governance happening in the front. It is targeted mainly at validators (and their teams) but also might be suitable for someone who likes to track specific validator governance activity.
+Citizen Web3 uses this bot to monitor governance across multiple chains and keep all important proposals in the front. It is targeted mainly at validators (and their teams) but also might be suitable for anyone who likes to track specific validator governance activity.
+
+**Note:** This bot is based on the original work by bro_n_bro team, which has been enhanced and adapted for Citizen Web3 operations.
 
 ## Setup
 

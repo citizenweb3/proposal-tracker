@@ -15,116 +15,147 @@ NOTIFIER_REMINDER_MODES = {
 
 NETWORKS = [
     # Example 1: Single LCD API endpoint (simple format)
+    # NOTE: Replace validator addresses with your own Citizen Web3 validator addresses
     {
         "name": "qwoyn",
-        "lcd_api": "https://lcd.qwoyn-1.bronbro.io",
-        "validator": "qwoynvaloper1dmfcpxnun5enhvx72cyvn5hcw3rjvnwd4u7r5f",
+        "lcd_api": "https://api-qwoyn.cosmos-spaces.cloud",
+        "validator": "YOUR_QWOYN_VALIDATOR_ADDRESS",
         "prefix": "qwoyn",
         "explorer": "https://cyb.ai/senate/"
     },
-    # Example 2: Multiple LCD API endpoints with automatic fallback
+    # Example 2: Multiple LCD API endpoints with automatic fallback (recommended)
     {
         "name": "bostrom",
         "lcd_endpoints": [  # Use lcd_endpoints (array) instead of lcd_api (string)
-            "https://lcd.bostrom.bronbro.io",
             "http://jupiter.cybernode.ai:36317",
-            "https://api.bostrom.alternative.io"  # Will fallback if first fails
+            "https://lcd.bostrom.cybernode.ai",
+            "https://api.bostrom.citizenweb3.com"  # Will fallback if first fails
         ],
-        "validator": "bostromvaloper1ydc5fy9fjdygvgw36u49yj39fr67pd9m5qexm8",
+        "validator": "YOUR_BOSTROM_VALIDATOR_ADDRESS",
         "prefix": "bostrom",
         "explorer": "https://cyb.ai/senate/"
     },
     {
         "name": "osmosis",
-        "lcd_api": "https://lcd.osmosis-1.bronbro.io",
-        "validator": "osmovaloper13tk45jkxgf7w0nxquup3suwaz2tx483xe832ge",
+        "lcd_endpoints": [
+            "https://lcd.osmosis.zone",
+            "https://api-osmosis.cosmos-spaces.cloud",
+            "https://rest.osmosis.interbloc.org"
+        ],
+        "validator": "YOUR_OSMOSIS_VALIDATOR_ADDRESS",
         "prefix": "osmo",
         "explorer": "https://www.mintscan.io/osmosis/proposals/"
     },
     {
         "name": "juno",
-        "lcd_api": "https://lcd.juno-1.bronbro.io",
-        "validator": "junovaloper1quqxfrxkycr0uzt4yk0d57tcq3zk7srm7sm6r8",
+        "lcd_endpoints": [
+            "https://lcd-juno.itastakers.com",
+            "https://api-juno.cosmos-spaces.cloud",
+            "https://rest.juno.silknodes.io"
+        ],
+        "validator": "YOUR_JUNO_VALIDATOR_ADDRESS",
         "prefix": "juno",
         "explorer": "https://www.mintscan.io/juno/proposals/"
     },
     {
         "name": "stargaze",
-        "lcd_api": "https://lcd.stargaze-1.bronbro.io",
-        "validator": "starsvaloper1y58hfnm90r4efhlydx0gavz57lvm7k6uulkg3h",
+        "lcd_endpoints": [
+            "https://rest.stargaze-apis.com",
+            "https://api-stargaze.cosmos-spaces.cloud",
+            "https://stargaze-api.polkachu.com"
+        ],
+        "validator": "YOUR_STARGAZE_VALIDATOR_ADDRESS",
         "prefix": "stars",
         "explorer": "https://www.mintscan.io/stargaze/proposals/"
     },
     {
         "name": "gravity",
-        "lcd_api": "https://lcd.gravity-bridge-3.bronbro.io",
-        "validator": "gravityvaloper1vyd4k5j636erx5y5kdqghdu3rfjtwc48vdc7r6",
+        "lcd_endpoints": [
+            "https://api-gravitybridge.cosmos-spaces.cloud",
+            "https://gravitychain.io:1317",
+            "https://gravity-api.polkachu.com"
+        ],
+        "validator": "YOUR_GRAVITY_VALIDATOR_ADDRESS",
         "prefix": "gravity",
         "explorer": "https://www.mintscan.io/gravity-bridge/proposals/"
     },
     {
         "name": "evmos",
-       "lcd_api": "https://lcd.evmos-9001-2.bronbro.io",
-       "validator": "evmosvaloper1ce4vh0e5kanlgc7z0rhcemvd8erjnfzcyfecl7",
+       "lcd_endpoints": [
+           "https://rest.evmos.lava.build",
+           "https://evmos-api.polkachu.com",
+           "https://api-evmos.cosmos-spaces.cloud"
+       ],
+       "validator": "YOUR_EVMOS_VALIDATOR_ADDRESS",
        "prefix": "evmos",
        "explorer": "https://www.mintscan.io/evmos/proposals/"
     },
     {
         "name": "crescent",
-        "lcd_api": "https://lcd.crescent-1.bronbro.io",
-        "validator": "crevaloper1c96vvme4k42zlvkc56fslmdpa2qj6u80xvqwau",
+        "lcd_endpoints": [
+            "https://mainnet.crescent.network:1317",
+            "https://api-crescent.cosmos-spaces.cloud",
+            "https://crescent-api.polkachu.com"
+        ],
+        "validator": "YOUR_CRESCENT_VALIDATOR_ADDRESS",
         "prefix": "cre",
         "explorer": "https://www.mintscan.io/crescent/proposals/"
     },
     {
         "name": "omniflix",
-        "lcd_api": "https://lcd.omniflixhub-1.bronbro.io",
-        "validator": "omniflixvaloper1e8grpphncncw9hrutyvnlv77n5dejwcne58zk4",
+        "lcd_endpoints": [
+            "https://rest.omniflix.nodestake.top",
+            "https://api-omniflixhub.cosmos-spaces.cloud",
+            "https://omniflix-api.polkachu.com"
+        ],
+        "validator": "YOUR_OMNIFLIX_VALIDATOR_ADDRESS",
         "prefix": "omniflix",
         "explorer": "https://www.mintscan.io/omniflix/proposals/"
     },
     {
         "name": "cosmoshub",
-        "lcd_api": "https://lcd.cosmoshub-4.bronbro.io",
-        "validator": "cosmosvaloper106yp7zw35wftheyyv9f9pe69t8rteumjrx52jg",
+        "lcd_endpoints": [
+            "https://lcd.cosmos.network",
+            "https://api-cosmoshub.cosmos-spaces.cloud",
+            "https://rest.cosmos.directory/cosmoshub"
+        ],
+        "validator": "YOUR_COSMOSHUB_VALIDATOR_ADDRESS",
         "prefix": "cosmos",
         "explorer": "https://www.mintscan.io/cosmos/proposals/"
     },
     {
         "name": "desmos",
-        "lcd_api": "https://lcd.desmos-mainnet.bronbro.io",
-        "validator": "desmosvaloper1sykf8q94l8q8mqstf64ptuvp74ueyehxpgcq76",
+        "lcd_endpoints": [
+            "https://api.mainnet.desmos.network",
+            "https://api-desmos.cosmos-spaces.cloud",
+            "https://desmos-api.polkachu.com"
+        ],
+        "validator": "YOUR_DESMOS_VALIDATOR_ADDRESS",
         "prefix": "desmos",
         "explorer": "https://www.mintscan.io/desmos/proposals/"
     },
     {
         "name": "stride",
-        "lcd_api": "https://lcd.stride-1.bronbro.io",
-        "validator": "stridevaloper1hl95uhecs4rwe0g432mknz2tsl84f0ltexpzc3",
+        "lcd_endpoints": [
+            "https://stride-api.polkachu.com",
+            "https://api-stride.cosmos-spaces.cloud",
+            "https://stride.api.m.stavr.tech"
+        ],
+        "validator": "YOUR_STRIDE_VALIDATOR_ADDRESS",
         "prefix": "stride",
         "explorer": "https://www.mintscan.io/stride/proposals/"
     },
     {
         "name": "composable-finance",
-        "lcd_api": "https://lcd.centauri-1.bronbro.io",
-        "validator": "centaurivaloper19klmacamxh9cnmq209zxagnjzr5gw9ee9nwqnj",
+        "lcd_endpoints": [
+            "https://api-composable.cosmos-spaces.cloud",
+            "https://composable-api.polkachu.com",
+            "https://centauri-rest.validavia.me"
+        ],
+        "validator": "YOUR_COMPOSABLE_VALIDATOR_ADDRESS",
         "prefix": "centauri",
         "explorer": "https://ping.pub/Centauri/gov"
     },
-    {
-        "name": "cosmic-horizon",
-        "lcd_api": "https://lcd.qwoyn-1.bronbro.io",
-        "validator": "qwoynvaloper1dmfcpxnun5enhvx72cyvn5hcw3rjvnwd4u7r5f",
-        "prefix": "qwoun",
-        "explorer": "https://ping.pub/qwoyn/gov"
-    },
-   {
-       "name": "composable-finance",
-       "lcd_api": "https://lcd.centauri-1.bronbro.io",
-       "validator": "centaurivaloper19klmacamxh9cnmq209zxagnjzr5gw9ee9nwqnj",
-       "prefix": "centauri",
-       "explorer": "https://ping.pub/Centauri/gov/"
-   },
    # Uncomment and configure to add Namada support
    # {
    #     "name": "namada",
